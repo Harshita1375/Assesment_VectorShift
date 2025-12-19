@@ -1,13 +1,44 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+:root {
+  --bg-main: radial-gradient(
+    1200px 600px at top left,
+    #6d28d9 0%,
+    #1e0b3c 40%,
+    #05010f 100%
+  );
+
+  --card-bg: linear-gradient(
+    180deg,
+    rgba(139, 92, 246, 0.25),
+    rgba(88, 28, 135, 0.25)
+  );
+
+  --card-border: rgba(168, 85, 247, 0.35);
+  --text-primary: #f5f3ff;
+  --text-secondary: #c4b5fd;
+  --accent: #8b5cf6;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  background: var(--bg-main);
+  color: var(--text-primary);
+}
+
+/* ===== React Flow Global Styling ===== */
+
+.react-flow__handle {
+  width: 10px;
+  height: 10px;
+  background: #a78bfa;
+  border: 2px solid #2e1065;
+}
+
+.react-flow__edge-path {
+  stroke: #a78bfa;
+  stroke-width: 2;
+  stroke-dasharray: 4 4;
 }

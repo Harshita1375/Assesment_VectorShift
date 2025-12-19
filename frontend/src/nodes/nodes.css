@@ -1,0 +1,77 @@
+/* ===== VectorShift Node Styles ===== */
+
+.node {
+  width: 240px;
+  border-radius: 14px;
+  padding: 10px;
+  background: linear-gradient(
+    180deg,
+    rgba(139, 92, 246, 0.25),
+    rgba(88, 28, 135, 0.25)
+  );
+  border: 1px solid rgba(168, 85, 247, 0.35);
+  box-shadow:
+    0 18px 40px rgba(139, 92, 246, 0.35);
+  backdrop-filter: blur(14px);
+  font-size: 13px;
+  color: #f5f3ff;
+}
+
+.node-header {
+  font-size: 14px;
+  font-weight: 600;
+  color: #f5f3ff;
+  margin-bottom: 8px;
+}
+
+.node-body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* ===== Inputs ===== */
+
+.node label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #c4b5fd;
+}
+
+.node input,
+.node select {
+  flex: 1;
+  padding: 6px 8px;
+  background: rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(139, 92, 246, 0.45);
+  border-radius: 8px;
+  font-size: 12px;
+  color: #ffffff;
+}
+
+.node input::placeholder {
+  color: #c4b5fd;
+}
+
+.node input:focus,
+.node select:focus {
+  outline: none;
+  border-color: #a78bfa;
+  box-shadow: 0 0 0 1px rgba(167, 139, 250, 0.6);
+}
+
+/* ===== React Flow Handles ===== */
+
+.react-flow__handle {
+  width: 10px;
+  height: 10px;
+  background: #a78bfa;
+  border: 2px solid #2e1065;
+}
+
+.react-flow__handle:hover {
+  background: #c4b5fd;
+}
